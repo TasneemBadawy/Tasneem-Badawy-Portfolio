@@ -1,0 +1,268 @@
+*{
+    margin: 0px;
+    padding: 0%;
+    box-sizing: border-box;
+}
+@keyframes scroll{
+    from{
+        transform: translateX(-100%);
+    }
+    to{
+        transform: translateX(100%);
+    }
+}
+/**********************Header**************************/
+
+header{
+    margin: 1% 0 0 2%;
+    background-color: rgb(10, 42, 8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:95%;;
+    height: 65px;
+    border-radius: 1.7em;
+
+
+}
+#logo{
+    cursor: pointer;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin: 0 0 0 2%;
+}
+#icon i{
+    font-size: 25px;
+}
+#logo p{
+    display: inline-block;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 4%;
+}
+#logo p a{
+    display: block;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+#icon {
+    background-color: rgb(251, 251, 6);
+    border-radius:50%;
+    width: fit-content;
+    padding: 1%;
+}
+ul{
+    margin-right: 100px;
+    
+}
+.nav{
+    position: relative;
+    z-index: 30;
+}
+.nav li{
+    text-decoration: none;
+    display: inline-block;
+    overflow: visible;
+}
+.nav li a{
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+#one{
+    color: rgb(193, 206, 11);
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+.nav li a:hover {
+    color: rgb(193, 206, 11);
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+
+#one:hover {
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+
+/******************************Main********************/
+.Cards {
+    height:100px;
+    padding: 100px 200px;
+    margin-top: 3%;
+}
+.title{
+   display: flex; 
+   justify-content: center;
+   color:black;
+   font-size: 2.2em;
+   font-weight: 800;
+   margin-bottom: 30px;
+}
+.content{
+    display:flex;
+    justify-content: center;
+}
+.card1{
+    position: relative;
+    background-color: white;
+    width: 21em;
+    box-shadow: 0 5px 25px  rgb(10, 42, 8);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    transition: 0.3s ease;
+}
+.card1:hover{
+     transform:  scale(1.1 , 1.1);
+}
+.icon{
+    position: absolute;
+    font-size:70px;
+    color:  rgb(10, 42, 8);
+    text-align: center;
+    top:-60px;
+    left:118px;
+
+}
+.info{
+text-align: center;
+}
+.info h3{
+    color:black;
+    font-size:30px;
+    font-weight: 610;
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 10px;
+}
+.info p{
+   text-align: center;
+    line-height: 1.5;
+    word-spacing: 0.3px;
+}
+.go{
+    display: block;
+    background-color:rgb(10, 42, 8);
+    color: white;
+    width: 150px;
+    height: 35px;
+    margin: 2% auto;
+    font-weight: 500;
+    border:  2px solid rgb(10, 42, 8);
+    border-radius: 40px;
+    box-shadow: 0 0 8px rgb(10, 42, 8);
+    transition: .5s;
+}
+.go a{
+    text-decoration: none;
+    font-weight: 600;
+    color: white;
+}
+.go:hover{
+    background-color: transparent;
+    box-shadow: none;
+    color: rgb(10, 42, 8);
+   
+}
+
+.go a:hover{
+    color:rgb(10, 42, 8);
+    font-weight: 600;
+}
+/************************************************************************/
+/* ========== TABLET (≤ 992px) ========== */
+@media (max-width: 992px){
+
+  header{
+    width: 98%;
+    height: auto;
+    flex-direction: column;
+    padding: 10px 0;
+  }
+
+  ul{
+    margin-right: 0;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .Cards{
+    padding: 80px 60px; /* override big 100px 200px */
+  }
+
+  .content{
+    flex-wrap: wrap; /* allow cards to wrap */
+    justify-content: center;
+  }
+
+  .card1{
+    width: 45%; /* 2 per row */
+  }
+
+  /* keep the big icon centered on narrower cards */
+  .card1 .icon{
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+
+/* ========== MOBILE (≤ 600px) ========== */
+@media (max-width: 600px){
+
+  header{
+    width: 100%;
+    margin-left: 0;
+    border-radius: 0;
+  }
+
+  #logo{
+    margin: 10px 0;
+  }
+
+  ul{
+    margin: 10px 0;
+  }
+
+  .nav li{
+    display: block;      /* stack nav items */
+    margin: 10px 0;
+  }
+
+  .Cards{
+    padding: 60px 20px;  /* reduce side padding */
+  }
+
+  .content{
+    flex-direction: column;  /* 1 card per row */
+    align-items: center;
+  }
+
+  .card1{
+    width: 92%;
+    margin: 25px 0;
+  }
+
+  /* center the top icon for narrow screens */
+  .card1 .icon{
+    left: 50%;
+    transform: translateX(-50%);
+    top: -55px;
+  }
+
+  .info h3{
+    font-size: 22px;
+  }
+
+  .go{
+    width: 100%;
+    max-width: 220px;
+  }
+}

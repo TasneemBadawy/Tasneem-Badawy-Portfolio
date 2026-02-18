@@ -1,0 +1,501 @@
+*{
+    margin: 0px;
+    padding: 0%;
+    box-sizing: border-box;
+}
+@keyframes scroll{
+    from{
+        transform: translateX(-100%);
+    }
+    to{
+        transform: translateX(100%);
+    }
+}
+/**********************Header**************************/
+
+header{
+    margin: 1% 0 0 2%;
+    background-color: rgb(10, 42, 8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:95%;;
+    height: 65px;
+    border-radius: 1.7em;
+
+
+}
+#logo{
+    cursor: pointer;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin: 0 0 0 2%;
+}
+#icon i{
+    font-size: 25px;
+}
+#logo p{
+    display: inline-block;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 4%;
+}
+#icon {
+    background-color: rgb(251, 251, 6);
+    border-radius:50%;
+    width: fit-content;
+    padding: 1%;
+}
+ul{
+    margin-right: 100px;
+    
+}
+.nav{
+     position: relative;
+    z-index: 30;
+}
+.nav li{
+    text-decoration: none;
+    display: inline-block;
+    overflow: visible;
+}
+.nav li a{
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+/*#one{
+    color: rgb(193, 206, 11);
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+}*/
+.nav li a:hover {
+    color: rgb(193, 206, 11);
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+
+/*#one:hover {
+
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+*/
+/*****************************************************/
+/*************************Main***********************/
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 80px;
+}
+.hi{
+    overflow: visible;
+}
+.hi button{
+    display: inline-block;
+    cursor: pointer;
+    font-size: 20px;
+    width: 100px;
+    height: 35px;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 1.5em;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.hi button:hover{
+    background-color: blue;
+    transform: scale(1.1);
+}
+
+.content{
+    position: relative;
+    margin-left: 5%;
+}
+.content h1{
+    font-size: 150px;
+}
+.content h2{
+    font-size: 130px;
+}
+.content h1 span{
+    color:rgb(193, 206, 11);
+}
+.image{
+    position: relative;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top: 5%;
+}
+
+.image::before {
+  
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    background: rgb(193, 206, 11);
+    border-radius: 50%;
+    z-index: -1;
+}
+.image img{
+    width: 530px;
+    position: absolute;
+    top:-560px;
+    z-index:2;
+}
+
+/**************************************Slide**************************/
+.back{
+    background: rgb(217, 197, 15);
+    width:2000px;
+    height:35px;
+    z-index:4;
+    margin-top:7.5%;
+}
+.slide{
+    background: rgb(217, 197, 15);
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:2000px;
+   /* margin-top: 9%;*/
+    height:35px;
+   /* animation: scroll 8s linear infinite;*/
+}
+.slide p , i{
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 3%;
+    
+}
+/************************************************************************/
+/*******************************Responsive*******************************/
+/*******************************Responsive*******************************/
+
+/* Tablet Styles - 768px to 992px */
+@media screen and (max-width: 992px) {
+    header {
+        width: 90%;
+        margin: 2% auto 0;
+        padding: 0 2%;
+    }
+
+    ul {
+        margin-right: 20px;
+    }
+
+    .nav li a {
+        margin-right: 15px;
+        font-size: 14px;
+    }
+
+    .main {
+        padding: 60px 40px;
+    }
+
+    .content h1 {
+        font-size: 100px;
+    }
+
+    .content h2 {
+        font-size: 90px;
+    }
+
+    .image::before {
+        width: 280px;
+        height: 280px;
+    }
+
+    .image img {
+        width: 450px;
+        top: -500px;
+    }
+
+    .back {
+        width: 100%;
+        margin-top: 15%;
+    }
+
+    .slide {
+        width: 100%;
+        animation: scroll 6s linear infinite;
+    }
+}
+
+/* Mobile Styles - 576px to 768px */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        margin: 2% auto;
+        width: 90%;
+    }
+
+    #logo {
+        margin: 0 0 10px 0;
+    }
+
+    ul {
+        margin-right: 0;
+        padding: 0;
+    }
+
+    .nav li a {
+        margin: 0 10px;
+        font-size: 13px;
+    }
+
+    .main {
+        padding: 40px 20px;
+    }
+
+    .content {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .content h1 {
+        font-size: 70px;
+    }
+
+    .content h2 {
+        font-size: 60px;
+    }
+
+    .hi button {
+        font-size: 18px;
+        width: 90px;
+        height: 32px;
+    }
+
+    .image {
+        margin-top: 15%;
+    }
+
+    .image::before {
+        width: 240px;
+        height: 240px;
+    }
+
+    .image img {
+        width: 380px;
+        top: -420px;
+    }
+
+    .back {
+        margin-top: 20%;
+        height: 30px;
+    }
+
+    .slide {
+        height: 30px;
+        animation: scroll 5s linear infinite;
+    }
+
+    .slide p, .slide i {
+        font-size: 16px;
+        margin-right: 2%;
+    }
+}
+
+/* Small Mobile Styles - 576px and below */
+@media screen and (max-width: 576px) {
+    .nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav li {
+        margin: 5px 0;
+    }
+
+    .nav li a {
+        margin: 0 8px;
+        font-size: 12px;
+    }
+
+    .main {
+        padding: 30px 15px;
+    }
+
+    .content h1 {
+        font-size: 50px;
+    }
+
+    .content h2 {
+        font-size: 42px;
+    }
+
+    .hi button {
+        font-size: 16px;
+        width: 80px;
+        height: 30px;
+    }
+
+    .image::before {
+        width: 200px;
+        height: 200px;
+    }
+
+    .image img {
+        width: 320px;
+        top: -350px;
+    }
+
+    .back {
+        margin-top: 25%;
+        height: 25px;
+    }
+
+    .slide {
+        height: 25px;
+        animation: scroll 4s linear infinite;
+    }
+
+    .slide p, .slide i {
+        font-size: 14px;
+        margin-right: 1.5%;
+    }
+}
+
+/* Extra Small Mobile Styles - 400px and below */
+@media screen and (max-width: 400px) {
+    #logo p {
+        font-size: 16px;
+    }
+
+    #icon i {
+        font-size: 20px;
+    }
+
+    .nav li a {
+        margin: 0 5px;
+        font-size: 11px;
+    }
+
+    .content h1 {
+        font-size: 40px;
+    }
+
+    .content h2 {
+        font-size: 32px;
+    }
+
+    .hi button {
+        font-size: 14px;
+        width: 70px;
+        height: 28px;
+    }
+
+    .image::before {
+        width: 160px;
+        height: 160px;
+    }
+
+    .image img {
+        width: 260px;
+        top: -280px;
+    }
+
+    .back {
+        margin-top: 30%;
+        height: 22px;
+    }
+
+    .slide {
+        height: 22px;
+        animation: scroll 3s linear infinite;
+    }
+
+    .slide p, .slide i {
+        font-size: 12px;
+    }
+}
+
+/* Landscape Mode for Mobile */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    header {
+        flex-direction: row;
+        height: 60px;
+        padding: 0 20px;
+    }
+
+    #logo {
+        margin: 0;
+    }
+
+    .main {
+        padding: 20px 40px;
+    }
+
+    .content h1 {
+        font-size: 60px;
+    }
+
+    .content h2 {
+        font-size: 50px;
+    }
+
+    .image {
+        margin-top: 5%;
+    }
+
+    .image::before {
+        width: 180px;
+        height: 180px;
+    }
+
+    .image img {
+        width: 300px;
+        top: -330px;
+    }
+
+    .back {
+        margin-top: 15%;
+    }
+}
+
+/* Tablet Landscape Mode */
+@media screen and (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+    .content h1 {
+        font-size: 120px;
+    }
+
+    .content h2 {
+        font-size: 110px;
+    }
+
+    .image img {
+        width: 500px;
+        top: -550px;
+    }
+}
+
+/* Fix for very wide screens - keep original desktop layout */
+@media screen and (min-width: 1200px) {
+    .back {
+        width: 2000px;
+    }
+    
+    .slide {
+        width: 2000px;
+    }
+}
+
+
+
+
+
